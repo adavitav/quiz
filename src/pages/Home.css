@@ -1,0 +1,75 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+  padding: 40px 20px;
+}
+
+.home h1 {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.home .description {
+  font-size: 20px;
+  margin-bottom: 32px;
+  color: var(--text);
+}
+
+.quiz-info {
+  background: var(--code-bg);
+  border-radius: 12px;
+  padding: 20px 32px;
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.quiz-info p {
+  margin: 0;
+  font-size: 16px;
+}
+
+.source-toggle {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 32px;
+}
+
+.toggle-button {
+    font-family: var(--sans);
+    font-size: 16px;
+    padding: 10px 24px;
+    border-radius: 8px;
+    border: 2px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.toggle-button.active {
+    border-color: var(--accent);
+    background: var(--accent-bg);
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.start-button {
+  font-family: var(--sans);
+  font-size: 20px;
+  padding: 14px 48px;
+  border-radius: 8px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.start-button:hover {
+  opacity: 0.85;
+}

@@ -1,0 +1,9 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100svh;
+  padding: 20px;
+  box-sizing: border-box;
+}

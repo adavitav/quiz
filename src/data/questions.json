@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What hook is used to manage state in a functional component?",
+    "options": ["useEffect", "useContext", "useState", "useReducer"],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What does JSX stand for?",
+    "options": [
+      "JavaScript XML",
+      "Java Syntax Extension",
+      "JSON XML Syntax",
+      "JavaScript Extension"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which method is used to render a React app to the DOM?",
+    "options": ["ReactDOM.render()", "React.mount()", "createRoot().render()", "document.render()"],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What is the correct way to pass data from a parent to a child component?",
+    "options": ["state", "props", "context", "refs"],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What does useEffect do?",
+    "options": [
+      "Manages component state",
+      "Creates a new component",
+      "Runs side effects after rendering",
+      "Handles user input"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What is the virtual DOM?",
+    "options": [
+      "A direct copy of the browser DOM",
+      "A lightweight JavaScript representation of the real DOM",
+      "A CSS rendering engine",
+      "A server-side DOM"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which hook lets you access values without causing re-renders?",
+    "options": ["useState", "useMemo", "useRef", "useCallback"],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What is the purpose of the key prop when rendering a list?",
+    "options": [
+      "It styles each list item",
+      "It helps React identify which items changed, were added, or removed",
+      "It sets the order of elements",
+      "It binds event handlers"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What does lifting state up mean in React?",
+    "options": [
+      "Moving state to a global store",
+      "Moving state to the closest common ancestor of components that need it",
+      "Deleting unnecessary state",
+      "Moving state into useEffect"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What will happen if you call setState directly inside a component body without useEffect?",
+    "options": [
+      "Nothing, it works fine",
+      "The component renders once and stops",
+      "It causes an infinite re-render loop",
+      "It throws a syntax error"
+    ],
+    "correctAnswer": 2
+  }
+]
